@@ -1,0 +1,7 @@
+/backup/
+/build/
+/.gradle/
+/*.jar
+/*.zip
+*.disabled
+__pycache__/

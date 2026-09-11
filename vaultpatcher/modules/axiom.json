@@ -2,7 +2,7 @@
     {
         "authors": "Mantodea",
         "name": "Axiom Chinese Simplified",
-        "desc": "Axiom的中文翻译",
+        "desc": "Axiom 6.0.5 (MC26.1) 中文翻译，适配 VaultPatcher 1.5.3-fix",
         "mods": "Axiom",
         "dynamic": false,
         "i18n": false
@@ -60,10 +60,6 @@
             {
                 "key": "Export as CSV",
                 "value": "将所选内容保存为CSV文件"
-            },
-            {
-                "key": "    ",
-                "value": "服务器禁止导出文件"
             },
             {
                 "key": "Selection is empty",
@@ -1365,6 +1361,46 @@
                 "key": "Masks only apply to tools while this window is open, docked or minimised. Closing this window will result in the mask deactivating",
                 "value": "遮罩功能只在遮罩窗口打开、停靠或最小化时生效。关闭遮罩窗口会导致遮罩功能失效"
             }
+        ]
+    },
+    {
+        "target_class": [
+            "com.moulberry.axiom.tools.script_brush.ScriptBrushPresets"
+        ],
+        "pairs": [
+            { "key": "Clear Foliage", "value": "清除植被" },
+            { "key": "Flowers", "value": "花" },
+            { "key": "Grass", "value": "草" },
+            { "key": "Heart", "value": "心形" },
+            { "key": "Kelp", "value": "海带" },
+            { "key": "Leafy Bushes", "value": "灌木丛" },
+            { "key": "Vines", "value": "藤蔓" }
+        ]
+    },
+    {
+        "target_class": [
+            "com.moulberry.axiom.editor.windows.operations.AnimatedRebuildWindow"
+        ],
+        "info": { "method": "render" },
+        "pairs": [
+            { "key": "\u26a0 Ensure you create a backup of your build before using this operation on it", "value": "\u26a0 使用此操作前，请确保已备份你的建筑" },
+            { "key": "Parameters", "value": "参数" },
+            { "key": "Start Delay (Seconds)", "value": "起始延迟（秒）" },
+            { "key": "Max Delay (Seconds)", "value": "最大延迟（秒）" },
+            { "key": "Air Block Delay (Seconds)", "value": "空气方块延迟（秒）" },
+            { "key": "Same Block Delay (Seconds)", "value": "相同方块延迟（秒）" },
+            { "key": "Different Block Delay (Seconds)", "value": "不同方块延迟（秒）" },
+            { "key": "Random Extra Delay (Seconds)", "value": "随机额外延迟（秒）" },
+            { "key": "Horizontal Multiplier", "value": "水平倍率" },
+            { "key": "Vertical Multiplier", "value": "垂直倍率" },
+            { "key": "Starting Point", "value": "起始点" },
+            { "key": "Place Structure Blocks to specify the starting points of the animation. If no Structure Blocks are present then the center is used instead", "value": "放置结构方块来指定动画起始点。若没有结构方块，则使用选区中心。" },
+            { "key": "Presets", "value": "预设" },
+            { "key": "Default", "value": "默认" },
+            { "key": "Horizontal Sheets", "value": "水平切片" },
+            { "key": "Very Random", "value": "高度随机" },
+            { "key": "Animated Rebuild", "value": "动画重建" },
+            { "key": "Do Animated Rebuild", "value": "开始动画重建" }
         ]
     }
 ]

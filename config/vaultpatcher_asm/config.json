@@ -1,9 +1,8 @@
 {
-  "mods": ["axiom"],
-  "classes": [],
-  "apply_mods": [],
-  "default_language": "en_us",
+  "modules": ["axiom"],
+  "default_language": "zh_cn",
   "class_patch": true,
+  "load_all_modules": false,
   "debug_mode": {
     "is_enable": false,
     "output_format": "<source> -> <target> in <class> [<ordinal>] | <info>",
