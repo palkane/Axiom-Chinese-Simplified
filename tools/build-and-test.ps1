@@ -26,10 +26,14 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'javac failed' }
     java -cp "build/tools;$deps" BuildLocalizationPatch Axiom-6.0.5-for-MC26.1.jar vaultpatcher/patch
     if ($LASTEXITCODE -ne 0) { throw 'Patch build failed' }
-    java -cp "build/tools;$deps" VerifyCompatibility Axiom-6.0.5-for-MC26.1.jar .
-    if ($LASTEXITCODE -ne 0) { throw 'VaultPatcher compatibility verification failed' }
-    python tools/test_translations.py
-    if ($LASTEXITCODE -ne 0) { throw 'Translation verification failed' }
+    if (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'VerifyCompatibility.java')) {
+        java -cp "build/tools;$deps" VerifyCompatibility Axiom-6.0.5-for-MC26.1.jar .
+        if ($LASTEXITCODE -ne 0) { throw 'VaultPatcher compatibility verification failed' }
+    }
+    if (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'test_translations.py')) {
+        python tools/test_translations.py
+        if ($LASTEXITCODE -ne 0) { throw 'Translation verification failed' }
+    }
 } finally {
     Pop-Location
 }

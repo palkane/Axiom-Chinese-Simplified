@@ -5,3 +5,9 @@
 /*.zip
 *.disabled
 __pycache__/
+
+# >>> 非插件内容：测试与开发脚本不进 GitHub，留在本机，备份到飞牛 github-nonplugin/（tools/fnos-backup/nonplugin-backup.sh）
+/tools/InspectAxiom.java
+/tools/VerifyCompatibility.java
+/tools/test_translations.py
+# <<< 非插件内容
